@@ -6,7 +6,7 @@ import HisIndicator from './components/HisIndicator';
 import AdiIndicator from './components/AdiIndicator';
 
 function App() {
-  const [viewMode, setViewMode] = useState('visual'); 
+  const [viewMode, setViewMode] = useState('visual');
   const [isDialogOpen, setIsDialogOpen] = useState(false);
   const [flightData, setFlightData] = useState({ altitude: 0, his: 0, adi: 0 });
 
@@ -29,8 +29,7 @@ function App() {
 
   return (
     <div className="app-container">
-      
-      {/* תפריט עליון מסודר בדיוק כמו בסקיצה */}
+
       <div className="top-menu">
         <button className="menu-btn" onClick={() => setViewMode('text')}>TEXT</button>
         <button className="menu-btn" onClick={() => setViewMode('visual')}>VISUAL</button>
@@ -39,7 +38,6 @@ function App() {
 
       <div className="display-area">
         {viewMode === 'text' ? (
-          /* תצוגת TEXT באליפסות */
           <div className="text-view">
             <div className="oval-display">
               <span>Altitude</span>
@@ -70,7 +68,7 @@ function App() {
           </div>
         </div>
       )}
-      
+
     </div>
   );
 }
